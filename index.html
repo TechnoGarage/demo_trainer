@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Trainer | Trasforma il Tuo Corpo, Supera i Tuoi Limiti</title>
+    <meta name="description" content="Raggiungi i tuoi obiettivi di fitness con un programma personalizzato. Allenamento in palestra, a casa o all'aperto con un trainer dedicato.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons (Lucide/FontAwesome alternative) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">DEMO<span>TRAINER</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">Chi Sono</a></li>
+            <li><a href="#services">Servizi</a></li>
+            <li><a href="#contact">Contatti</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content reveal">
+            <h1>PORTA IL TUO CORPO AL <span class="gradient-text">LIVELLO SUCCESSIVO</span></h1>
+            <p>Non è solo allenamento, è uno stile di vita. Supera i tuoi limiti con programmi su misura per la tua forza e il tuo benessere.</p>
+            <a href="#contact" class="cta-button">PRENOTA UNA CONSULENZA</a>
+        </div>
+        <div class="hero-image reveal">
+            <img src="assets/img/personal trainer.png" alt="Personal Trainer" onerror="this.src='https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80'">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about reveal">
+        <h2 class="section-title">CHI SONO</h2>
+        <div class="about-content">
+            <p>Passione per il movimento, dedizione al risultato. Con anni di esperienza nel settore del fitness, aiuto le persone a riscoprire il proprio potenziale fisico. Il mio approccio non si ferma alla tecnica, ma punta a costruire la mentalità necessaria per mantenere costanza nel tempo.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title reveal">I MIEI SERVIZI</h2>
+        <div class="services-grid">
+            <!-- In Palestra -->
+            <div class="service-card reveal">
+                <img src="assets/img/allenamento palestra.png" alt="Allenamento in Palestra">
+                <div class="service-info">
+                    <h3>IN PALESTRA</h3>
+                    <p>Focus sull'uso di attrezzature professionali, correzione della tecnica e superamento dei limiti di forza e resistenza in un ambiente dedicato.</p>
+                </div>
+            </div>
+
+            <!-- A Casa -->
+            <div class="service-card reveal">
+                <img src="assets/img/allenamento casa.png" alt="Allenamento a Casa">
+                <div class="service-info">
+                    <h3>A CASA</h3>
+                    <p>Massima comodità e ottimizzazione degli spazi domestici. Allenamenti a corpo libero o con piccoli attrezzi, studiati per chi ha poco tempo.</p>
+                </div>
+            </div>
+
+            <!-- All'Aperto -->
+            <div class="service-card reveal">
+                <img src="assets/img/allenamento esterno.png" alt="Allenamento all'Aperto">
+                <div class="service-info">
+                    <h3>ALL'APERTO</h3>
+                    <p>Libertà totale. Allenamento funzionale nei parchi per ritrovare l'energia della natura e migliorare il benessere psicofisico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal">
+        <h2 class="section-title">INIZIA OGGI</h2>
+        <div class="contact-container">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" name="name" placeholder="Inserisci il tuo nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="la-tua@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="training-type">Tipo di Allenamento Preferito</label>
+                    <select id="training-type" name="training-type" required>
+                        <option value="" disabled selected>Seleziona un'opzione</option>
+                        <option value="palestra">In Palestra</option>
+                        <option value="casa">A Casa</option>
+                        <option value="aperto">All'Aperto</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn" id="submit-btn">Invia Messaggio</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">DEMO<span>TRAINER</span></div>
+        <p>&copy; 2026 Demo Trainer. Tutti i diritti riservati.</p>
+        <div class="social-links">
+            <a href="#"><i data-lucide="instagram"></i></a>
+            <a href="#"><i data-lucide="facebook"></i></a>
+            <a href="#"><i data-lucide="youtube"></i></a>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
